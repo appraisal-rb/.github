@@ -15,21 +15,29 @@ Use the [appraisal-rb tag on RubyForum][ruby-forum] for questions, migration
 notes, and longer-form support threads. Discord is available for live
 coordination.
 
+### Financial Support
+
+Support appraisal-rb through [Open Collective][fund],
+[GitHub Sponsors][sponsor], or [Liberapay][liberapay].
+
 ## Projects
 
-| Project | Description | RubyGems | Current CI |
-|---------|-------------|----------|------------|
-| [appraisal2](https://github.com/appraisal-rb/appraisal2) | Find out what your Ruby gems are worth. | [![appraisal2][appraisal2-rank-img]][appraisal2-rank] | [![CI Current][appraisal2-ci-img]][appraisal2-ci] |
-| [appraisal2-rubocop](https://github.com/appraisal-rb/appraisal2-rubocop) | Run RuboCop cleanup after Appraisal2 gemfile generation. | [![appraisal2-rubocop][appraisal2-rubocop-rank-img]][appraisal2-rubocop-rank] | [![CI Current][appraisal2-rubocop-ci-img]][appraisal2-rubocop-ci] |
-| [gem_mine](https://github.com/appraisal-rb/gem_mine) | Tools for creating and cleaning up scaffolded Ruby gem workspaces. | [![gem_mine][gem-mine-rank-img]][gem-mine-rank] | [![CI Current][gem-mine-ci-img]][gem-mine-ci] |
-| [kettle-jem-appraisals](https://github.com/appraisal-rb/kettle-jem-appraisals) | Auto-generate Appraisal matrices for kettle-jem managed gems. | [![kettle-jem-appraisals][kettle-jem-appraisals-rank-img]][kettle-jem-appraisals-rank] | [![CI Current][kettle-jem-appraisals-ci-img]][kettle-jem-appraisals-ci] |
-| [setup-ruby-flash](https://github.com/appraisal-rb/setup-ruby-flash) | GitHub Action for fast Ruby setup in Appraisal-heavy CI. | - | [![CI Current][setup-ruby-flash-ci-img]][setup-ruby-flash-ci] |
-| [setup-rv](https://github.com/appraisal-rb/setup-rv) | GitHub Action support for `rv` based Ruby workflows. | - | [![CI Current][setup-rv-ci-img]][setup-rv-ci] |
+| Project | Description | RubyGems | Current CI | Funding |
+|---------|-------------|----------|------------|---------|
+| [appraisal2](https://github.com/appraisal-rb/appraisal2) | Find out what your Ruby gems are worth. | [![appraisal2][appraisal2-rank-img]][appraisal2-rank] | [![CI Current][appraisal2-ci-img]][appraisal2-ci] | [Open Collective][fund] / [GitHub Sponsors][sponsor] / [Liberapay][liberapay] |
+| [appraisal2-rubocop](https://github.com/appraisal-rb/appraisal2-rubocop) | Run RuboCop cleanup after Appraisal2 gemfile generation. | [![appraisal2-rubocop][appraisal2-rubocop-rank-img]][appraisal2-rubocop-rank] | [![CI Current][appraisal2-rubocop-ci-img]][appraisal2-rubocop-ci] | [Open Collective][fund] / [GitHub Sponsors][sponsor] / [Liberapay][liberapay] |
+| [gem_mine](https://github.com/appraisal-rb/gem_mine) | Tools for creating and cleaning up scaffolded Ruby gem workspaces. | [![gem_mine][gem-mine-rank-img]][gem-mine-rank] | [![CI Current][gem-mine-ci-img]][gem-mine-ci] | [Open Collective][fund] / [GitHub Sponsors][sponsor] / [Liberapay][liberapay] |
+| [kettle-jem-appraisals](https://github.com/appraisal-rb/kettle-jem-appraisals) | Auto-generate Appraisal matrices for kettle-jem managed gems. | [![kettle-jem-appraisals][kettle-jem-appraisals-rank-img]][kettle-jem-appraisals-rank] | [![CI Current][kettle-jem-appraisals-ci-img]][kettle-jem-appraisals-ci] | [Open Collective][fund] / [GitHub Sponsors][sponsor] / [Liberapay][liberapay] |
+| [setup-ruby-flash](https://github.com/appraisal-rb/setup-ruby-flash) | GitHub Action for fast Ruby setup in Appraisal-heavy CI. | - | [![CI Current][setup-ruby-flash-ci-img]][setup-ruby-flash-ci] | [Open Collective][fund] / [GitHub Sponsors][sponsor] / [Liberapay][liberapay] |
+| [setup-rv](https://github.com/appraisal-rb/setup-rv) | GitHub Action support for `rv` based Ruby workflows. | - | [![CI Current][setup-rv-ci-img]][setup-rv-ci] | [Open Collective][fund] / [GitHub Sponsors][sponsor] / [Liberapay][liberapay] |
 
 [ruby-forum]: https://www.rubyforum.org/tag/appraisal-rb
 [ruby-forum-img]: https://img.shields.io/discourse/topics?server=https%3A%2F%2Fwww.rubyforum.org&style=for-the-badge&logo=discourse&label=Ruby%20Users%20Forum
 [discord]: https://discord.gg/3qme4XHNKN
 [discord-img]: https://img.shields.io/discord/1373797679469170758?style=for-the-badge&logo=discord
+[fund]: https://opencollective.com/appraisal-rb
+[sponsor]: https://github.com/sponsors/pboling
+[liberapay]: https://liberapay.com/pboling/donate
 [appraisal2-rank]: https://bestgems.org/gems/appraisal2
 [appraisal2-rank-img]: https://img.shields.io/gem/rd/appraisal2.svg
 [appraisal2-ci]: https://github.com/appraisal-rb/appraisal2/actions/workflows/current.yml
