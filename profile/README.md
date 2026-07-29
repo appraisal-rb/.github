@@ -28,8 +28,8 @@ Support appraisal-rb through [Open Collective][fund],
 | [appraisal2-rubocop](https://github.com/appraisal-rb/appraisal2-rubocop) | Run RuboCop cleanup after Appraisal2 gemfile generation. | [![appraisal2-rubocop][appraisal2-rubocop-rank-img]][appraisal2-rubocop-rank] | [![CI Current][appraisal2-rubocop-ci-img]][appraisal2-rubocop-ci] | [Open Collective][fund] / [GitHub Sponsors][sponsor] / [Liberapay][liberapay] |
 | [gem_mine](https://github.com/appraisal-rb/gem_mine) | Tools for creating and cleaning up scaffolded Ruby gem workspaces. | [![gem_mine][gem-mine-rank-img]][gem-mine-rank] | [![CI Current][gem-mine-ci-img]][gem-mine-ci] | [Open Collective][fund] / [GitHub Sponsors][sponsor] / [Liberapay][liberapay] |
 | [kettle-jem-appraisals](https://github.com/appraisal-rb/kettle-jem-appraisals) | Auto-generate Appraisal matrices for kettle-jem managed gems. | [![kettle-jem-appraisals][kettle-jem-appraisals-rank-img]][kettle-jem-appraisals-rank] | [![CI Current][kettle-jem-appraisals-ci-img]][kettle-jem-appraisals-ci] | [Open Collective][fund] / [GitHub Sponsors][sponsor] / [Liberapay][liberapay] |
-| [setup-ruby-flash](https://github.com/appraisal-rb/setup-ruby-flash) | GitHub Action for fast Ruby setup in Appraisal-heavy CI. | - | [![CI Current][setup-ruby-flash-ci-img]][setup-ruby-flash-ci] | [Open Collective][fund] / [GitHub Sponsors][sponsor] / [Liberapay][liberapay] |
-| [setup-rv](https://github.com/appraisal-rb/setup-rv) | GitHub Action support for `rv` based Ruby workflows. | - | [![CI Current][setup-rv-ci-img]][setup-rv-ci] | [Open Collective][fund] / [GitHub Sponsors][sponsor] / [Liberapay][liberapay] |
+| [setup-ruby-flash](https://github.com/appraisal-rb/setup-ruby-flash) | GitHub Action for fast Ruby setup in Appraisal-heavy CI. | - | - | [Open Collective][fund] / [GitHub Sponsors][sponsor] / [Liberapay][liberapay] |
+| [setup-rv](https://github.com/appraisal-rb/setup-rv) | GitHub Action support for `rv` based Ruby workflows. | - | - | [Open Collective][fund] / [GitHub Sponsors][sponsor] / [Liberapay][liberapay] |
 
 [ruby-forum]: https://www.rubyforum.org/tag/appraisal-rb
 [ruby-forum-img]: https://img.shields.io/discourse/topics?server=https%3A%2F%2Fwww.rubyforum.org&style=for-the-badge&logo=discourse&label=Ruby%20Users%20Forum
@@ -54,7 +54,3 @@ Support appraisal-rb through [Open Collective][fund],
 [kettle-jem-appraisals-rank-img]: https://img.shields.io/gem/rd/kettle-jem-appraisals.svg
 [kettle-jem-appraisals-ci]: https://github.com/appraisal-rb/kettle-jem-appraisals/actions/workflows/current.yml
 [kettle-jem-appraisals-ci-img]: https://github.com/appraisal-rb/kettle-jem-appraisals/actions/workflows/current.yml/badge.svg?branch=main
-[setup-ruby-flash-ci]: https://github.com/appraisal-rb/setup-ruby-flash/actions/workflows/current.yml
-[setup-ruby-flash-ci-img]: https://github.com/appraisal-rb/setup-ruby-flash/actions/workflows/current.yml/badge.svg?branch=main
-[setup-rv-ci]: https://github.com/appraisal-rb/setup-rv/actions/workflows/current.yml
-[setup-rv-ci-img]: https://github.com/appraisal-rb/setup-rv/actions/workflows/current.yml/badge.svg?branch=main
