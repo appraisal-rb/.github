@@ -29,7 +29,6 @@ Support appraisal-rb through [Open Collective][fund],
 | [gem_mine](https://github.com/appraisal-rb/gem_mine) | Tools for creating and cleaning up scaffolded Ruby gem workspaces. | [![gem_mine][gem-mine-rank-img]][gem-mine-rank] | [![CI Current][gem-mine-ci-img]][gem-mine-ci] | [Open Collective][fund] / [GitHub Sponsors][sponsor] / [Liberapay][liberapay] |
 | [kettle-jem-appraisals](https://github.com/appraisal-rb/kettle-jem-appraisals) | Auto-generate Appraisal matrices for kettle-jem managed gems. | [![kettle-jem-appraisals][kettle-jem-appraisals-rank-img]][kettle-jem-appraisals-rank] | [![CI Current][kettle-jem-appraisals-ci-img]][kettle-jem-appraisals-ci] | [Open Collective][fund] / [GitHub Sponsors][sponsor] / [Liberapay][liberapay] |
 | [setup-ruby-flash](https://github.com/appraisal-rb/setup-ruby-flash) | GitHub Action for fast Ruby setup in Appraisal-heavy CI. | - | - | [Open Collective][fund] / [GitHub Sponsors][sponsor] / [Liberapay][liberapay] |
-| [setup-rv](https://github.com/appraisal-rb/setup-rv) | GitHub Action support for `rv` based Ruby workflows. | - | - | [Open Collective][fund] / [GitHub Sponsors][sponsor] / [Liberapay][liberapay] |
 
 [ruby-forum]: https://www.rubyforum.org/tag/appraisal-rb
 [ruby-forum-img]: https://img.shields.io/discourse/topics?server=https%3A%2F%2Fwww.rubyforum.org&style=for-the-badge&logo=discourse&label=Ruby%20Users%20Forum
