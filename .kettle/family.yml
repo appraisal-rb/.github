@@ -1,0 +1,49 @@
+family:
+  name: appraisal-rb
+  mode: sibling_repos
+
+template:
+  local_env:
+    STRUCTUREDMERGE_DEV: "{{config_root}}/../structuredmerge/ruby/gems"
+    STRUCTUREDMERGE_CORE_DEV: "{{config_root}}/../structuredmerge/structuredmerge"
+    KETTLE_DEV_DEV: "{{config_root}}/../kettle-dev"
+  normalize_lockfiles: true
+  normalize_lockfiles_command: >-
+    bundle update nomono &&
+    if bundle platform | grep -Fqx '* aarch64-linux'; then bundle lock --remove-platform=aarch64-linux; fi &&
+    if bundle platform | grep -Fqx '* x86_64-darwin'; then bundle lock --remove-platform=x86_64-darwin; fi &&
+    bundle lock --add-platform=aarch64-linux-gnu &&
+    bundle lock --add-platform=aarch64-linux-musl &&
+    bundle lock --add-platform=arm-linux-gnu &&
+    bundle lock --add-platform=arm-linux-musl &&
+    bundle lock --add-platform=arm64-darwin &&
+    bundle lock --add-platform=x86_64-linux &&
+    bundle lock --add-platform=x86_64-linux-gnu &&
+    bundle lock --add-platform=x86_64-linux-musl &&
+    bundle lock --add-checksums
+
+members:
+  roots:
+    - appraisal2
+    - appraisal2-rubocop
+    - gem_mine
+    - kettle-jem-appraisals
+  order:
+    mode: dependency
+    hints:
+      - appraisal2
+      - appraisal2-rubocop
+      - gem_mine
+      - kettle-jem-appraisals
+
+pre_release:
+  image_url_skip_patterns:
+    - https://img.shields.io/*
+    - https://contrib.rocks/image*
+
+release:
+  graph_contract: registry_only
+  waves:
+    - [gem_mine]
+    - [appraisal2]
+    - [appraisal2-rubocop,kettle-jem-appraisals]

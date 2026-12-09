@@ -1,0 +1,34 @@
+# Shared development boundary for dog-food Ruby gems.
+#
+# Dog-food gems are sibling repositories under this directory. Keep inherited
+# workspace env from pointing their local dependency wiring at structuredmerge/.
+
+[env]
+KJ_RUBYFORUM_FAMILY_TAG = "appraisal-rb"
+FORGE_ORG = "appraisal-rb"
+FUNDING_ORG = "appraisal-rb"
+KETTLE_DEV_DEV = "false"
+OPENCOLLECTIVE_HANDLE = "appraisal-rb"
+VENDOR_GEM_DIR = "{{config_root}}/vendor"
+VENDORED_GEMS = ""
+
+[tools]
+ruby = "4.0.10"
+
+[tasks.deps-local]
+raw = true
+description = "Update dependencies against local family and Kettle sources"
+run = "APPRAISAL_RB_DEV={{config_root}} KETTLE_DEV_DEV={{config_root}}/../kettle-dev bundle exec kettle-family bup --execute --no-commit"
+
+[tasks.deps-release]
+raw = true
+description = "Update dependencies from released sources and commit lockfiles"
+run = "APPRAISAL_RB_DEV=false KETTLE_DEV_DEV=false bundle exec kettle-family bup --execute --commit"
+
+[tasks.release]
+description = "Publish the family; pass release options after --"
+raw = true
+run = "APPRAISAL_RB_DEV={{config_root}} bundle exec kettle-family release --execute --publish --secrets-provider op"
+
+[task_config]
+includes = ["mise-family.tasks.toml"]
