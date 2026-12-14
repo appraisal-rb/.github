@@ -1,6 +1,7 @@
 family:
   name: appraisal-rb
   mode: sibling_repos
+  local_path_env: APPRAISAL_RB_DEV
 
 template:
   local_env:
