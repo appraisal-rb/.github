@@ -9,6 +9,7 @@ FORGE_ORG = "appraisal-rb"
 FUNDING_ORG = "appraisal-rb"
 KETTLE_DEV_DEV = "false"
 OPENCOLLECTIVE_HANDLE = "appraisal-rb"
+KJ_FUNDING_CLOUDROOM_REFERRAL = "https://go.cloudroom.dev/u9f53f181a"
 VENDOR_GEM_DIR = "{{config_root}}/vendor"
 VENDORED_GEMS = ""
 
